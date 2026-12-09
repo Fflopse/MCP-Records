@@ -46,38 +46,108 @@
     },
     "2wc": {
         "name": "2wc",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Premium",
+        "minecraft_party": {
+            "Gewonnene Spiele": 766.0,
+            "Gewonnene Minispiele": 4869.0,
+            "Gespielte Spiele": 1691.0,
+            "Gespielte Minispiele": 12250.0,
+            "Spielzeit": "21.0d 0.0h 46.0m",
+            "Punkte": 51123.0,
+            "Rang": 60,
+            "Winrate %": 45.3,
+            "Minigame Winrate %": 39.75
+        }
     },
     "Acidey": {
         "name": "Acidey",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Premium",
+        "minecraft_party": {
+            "Gewonnene Spiele": 1229,
+            "Gewonnene Minispiele": 6378,
+            "Gespielte Spiele": 1796.0,
+            "Gespielte Minispiele": 13694.0,
+            "Spielzeit": "21.0d 2.0h 50.0m",
+            "Punkte": 62832.0,
+            "Rang": 51,
+            "Winrate %": 68.43,
+            "Minigame Winrate %": 46.58
+        }
     },
     "Allooy": {
         "name": "Allooy",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Premium+",
+        "minecraft_party": {
+            "Gewonnene Spiele": 1667.0,
+            "Gewonnene Minispiele": 10329.0,
+            "Gespielte Spiele": 2103.0,
+            "Gespielte Minispiele": 17605.0,
+            "Spielzeit": "29.0d 11.0h 14.0m",
+            "Punkte": 108891.0,
+            "Rang": 18,
+            "Winrate %": 79.27,
+            "Minigame Winrate %": 58.67
+        }
     },
     "Anni808": {
         "name": "Anni808",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Spieler",
+        "minecraft_party": {
+            "Gewonnene Spiele": 114,
+            "Gewonnene Minispiele": 853,
+            "Gespielte Spiele": 1470,
+            "Gespielte Minispiele": 10388,
+            "Spielzeit": "17d 1h 25m",
+            "Punkte": 13996,
+            "Rang": 414,
+            "Winrate %": 7.76,
+            "Minigame Winrate %": 8.21
+        }
     },
     "AnzeigeGehtRaus": {
         "name": "AnzeigeGehtRaus",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Spieler",
+        "minecraft_party": {
+            "Gewonnene Spiele": 420.0,
+            "Gewonnene Minispiele": 2429.0,
+            "Gespielte Spiele": 1593.0,
+            "Gespielte Minispiele": 12253.0,
+            "Spielzeit": "19.0d 17.0h 41.0m",
+            "Punkte": 35670.0,
+            "Rang": 99,
+            "Winrate %": 26.37,
+            "Minigame Winrate %": 19.82
+        }
     },
     "ArthurAlchemist": {
         "name": "ArthurAlchemist",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Spieler",
+        "minecraft_party": {
+            "Gewonnene Spiele": 656,
+            "Gewonnene Minispiele": 2757,
+            "Gespielte Spiele": 1111,
+            "Gespielte Minispiele": 6855,
+            "Spielzeit": "13d 4h 41m",
+            "Punkte": 32720,
+            "Rang": 107,
+            "Winrate %": 59.05,
+            "Minigame Winrate %": 40.22
+        }
     },
     "Axollotel": {
         "name": "Axollotel",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Spieler",
+        "minecraft_party": {
+            "Gewonnene Spiele": 36,
+            "Gewonnene Minispiele": 291,
+            "Gespielte Spiele": 237,
+            "Gespielte Minispiele": 1691,
+            "Spielzeit": "2d 18h 41m",
+            "Punkte": 3720,
+            "Rang": 3457,
+            "Winrate %": 15.19,
+            "Minigame Winrate %": 17.21
+        }
     },
     "Bartschii": {
         "name": "Bartschii",
@@ -126,6 +196,11 @@
     },
     "Carl1_1": {
         "name": "Carl1_1",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
+    "Cemsy": {
+        "name": "Cemsy",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -486,153 +561,53 @@
     },
     "Lauch1899": {
         "name": "Lauch1899",
-        "rank": "Premium",
-        "minecraft_party": {
-            "Gewonnene Spiele": 1036.0,
-            "Gewonnene Minispiele": 6304.0,
-            "Gespielte Spiele": 2509.0,
-            "Gespielte Minispiele": 18826.0,
-            "Spielzeit": "33.0d 11.0h 16.0m",
-            "Punkte": 83442.0,
-            "Rang": 30,
-            "Winrate %": 41.29,
-            "Minigame Winrate %": 33.49
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "LeMetin_": {
         "name": "LeMetin_",
-        "rank": "Spieler",
-        "minecraft_party": {
-            "Gewonnene Spiele": 725.0,
-            "Gewonnene Minispiele": 4141.0,
-            "Gespielte Spiele": 1771.0,
-            "Gespielte Minispiele": 13516.0,
-            "Spielzeit": "20.0d 12.0h 10.0m",
-            "Punkte": 49011.0,
-            "Rang": 68,
-            "Winrate %": 40.94,
-            "Minigame Winrate %": 30.64
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "LeWi_100": {
         "name": "LeWi_100",
-        "rank": "Spieler",
-        "minecraft_party": {
-            "Gewonnene Spiele": 193.0,
-            "Gewonnene Minispiele": 1208.0,
-            "Gespielte Spiele": 650.0,
-            "Gespielte Minispiele": 4922.0,
-            "Spielzeit": "7.0d 15.0h 0.0m",
-            "Punkte": 15229.0,
-            "Rang": 359,
-            "Winrate %": 29.69,
-            "Minigame Winrate %": 24.54
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "Lennart0911": {
         "name": "Lennart0911",
-        "rank": "Spieler",
-        "minecraft_party": {
-            "Gewonnene Spiele": 342,
-            "Gewonnene Minispiele": 2152,
-            "Gespielte Spiele": 778,
-            "Gespielte Minispiele": 6429,
-            "Spielzeit": "9d 1h 22m",
-            "Punkte": 25393,
-            "Rang": 148,
-            "Winrate %": 43.96,
-            "Minigame Winrate %": 33.47
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "LilFueller": {
         "name": "LilFueller",
-        "rank": "Spieler",
-        "minecraft_party": {
-            "Gewonnene Spiele": 26.0,
-            "Gewonnene Minispiele": 161.0,
-            "Gespielte Spiele": 1009.0,
-            "Gespielte Minispiele": 7396.0,
-            "Spielzeit": "12.0d 5.0h 45.0m",
-            "Punkte": 2708.0,
-            "Rang": 5728,
-            "Winrate %": 2.58,
-            "Minigame Winrate %": 2.18
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "Lingex": {
         "name": "Lingex",
-        "rank": "Spieler",
-        "minecraft_party": {
-            "Gewonnene Spiele": 410.0,
-            "Gewonnene Minispiele": 2451.0,
-            "Gespielte Spiele": 1571.0,
-            "Gespielte Minispiele": 10917.0,
-            "Spielzeit": "19.0d 20.0h 0.0m",
-            "Punkte": 32628.0,
-            "Rang": 108,
-            "Winrate %": 26.1,
-            "Minigame Winrate %": 22.45
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "LordAlexos": {
         "name": "LordAlexos",
-        "rank": "Spieler",
-        "minecraft_party": {
-            "Gewonnene Spiele": 345.0,
-            "Gewonnene Minispiele": 1694.0,
-            "Gespielte Spiele": 862.0,
-            "Gespielte Minispiele": 6356.0,
-            "Spielzeit": "10.0d 13.0h 57.0m",
-            "Punkte": 22878.0,
-            "Rang": 178,
-            "Winrate %": 40.02,
-            "Minigame Winrate %": 26.65
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "Lord_Weibull": {
         "name": "Lord_Weibull",
-        "rank": "Premium",
-        "minecraft_party": {
-            "Gewonnene Spiele": 897,
-            "Gewonnene Minispiele": 4749,
-            "Gespielte Spiele": 1375,
-            "Gespielte Minispiele": 9288,
-            "Spielzeit": "14d 7h 6m",
-            "Punkte": 47202,
-            "Rang": 70,
-            "Winrate %": 65.24,
-            "Minigame Winrate %": 51.13
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "Lubottus": {
         "name": "Lubottus",
-        "rank": "Spieler",
-        "minecraft_party": {
-            "Gewonnene Spiele": 809.0,
-            "Gewonnene Minispiele": 4393.0,
-            "Gespielte Spiele": 1756.0,
-            "Gespielte Minispiele": 11948.0,
-            "Spielzeit": "20.0d 8.0h 17.0m",
-            "Punkte": 50823.0,
-            "Rang": 61,
-            "Winrate %": 46.07,
-            "Minigame Winrate %": 36.77
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "LucaaOn": {
         "name": "LucaaOn",
-        "rank": "Spieler",
-        "minecraft_party": {
-            "Gewonnene Spiele": 648,
-            "Gewonnene Minispiele": 3294,
-            "Gespielte Spiele": 938,
-            "Gespielte Minispiele": 7062,
-            "Spielzeit": "10d 12h 5m",
-            "Punkte": 33961,
-            "Rang": 104,
-            "Winrate %": 69.08,
-            "Minigame Winrate %": 46.64
-        }
+        "rank": "Error",
+        "minecraft_party": {}
     },
     "Luis_XYZ": {
         "name": "Luis_XYZ",
@@ -684,11 +659,6 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "MoZadaTV": {
-        "name": "MoZadaTV",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
     "Morittz": {
         "name": "Morittz",
         "rank": "Error",
@@ -726,6 +696,11 @@
     },
     "Nervigerr": {
         "name": "Nervigerr",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
+    "NewNormal0947": {
+        "name": "NewNormal0947",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -774,16 +749,6 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "Philosophin": {
-        "name": "Philosophin",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "Phoenix3000": {
-        "name": "Phoenix3000",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
     "Picutar": {
         "name": "Picutar",
         "rank": "Error",
@@ -829,8 +794,18 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "Red_An": {
+        "name": "Red_An",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "ReichesBrot": {
         "name": "ReichesBrot",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
+    "Ritokii": {
+        "name": "Ritokii",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1029,11 +1004,6 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "WachsameWachtel": {
-        "name": "WachsameWachtel",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
     "Wienerisch": {
         "name": "Wienerisch",
         "rank": "Error",
@@ -1159,13 +1129,13 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "frutigall": {
-        "name": "frutigall",
+    "foenichs": {
+        "name": "foenichs",
         "rank": "Error",
         "minecraft_party": {}
     },
-    "galanzus": {
-        "name": "galanzus",
+    "frutigall": {
+        "name": "frutigall",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1196,6 +1166,11 @@
     },
     "lizsyy": {
         "name": "lizsyy",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
+    "lolisamakun": {
+        "name": "lolisamakun",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1264,8 +1239,8 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "revolverz": {
-        "name": "revolverz",
+    "revolverz_": {
+        "name": "revolverz_",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1311,11 +1286,6 @@
     },
     "unausgesprochen": {
         "name": "unausgesprochen",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "vzqs": {
-        "name": "vzqs",
         "rank": "Error",
         "minecraft_party": {}
     },
