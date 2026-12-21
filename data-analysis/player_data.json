@@ -6,13 +6,33 @@
     },
     "21brizi": {
         "name": "21brizi",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Spieler",
+        "minecraft_party": {
+            "Gewonnene Spiele": 137,
+            "Gewonnene Minispiele": 681,
+            "Gespielte Spiele": 221,
+            "Gespielte Minispiele": 1656,
+            "Spielzeit": "2d 14h 40m",
+            "Punkte": 7681,
+            "Rang": 1102,
+            "Winrate %": 61.99,
+            "Minigame Winrate %": 41.12
+        }
     },
     "2B9": {
         "name": "2B9",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Spieler",
+        "minecraft_party": {
+            "Gewonnene Spiele": 714.0,
+            "Gewonnene Minispiele": 4067.0,
+            "Gespielte Spiele": 1123.0,
+            "Gespielte Minispiele": 9250.0,
+            "Spielzeit": "13.0d 21.0h 24.0m",
+            "Punkte": 40112.0,
+            "Rang": 86,
+            "Winrate %": 63.58,
+            "Minigame Winrate %": 43.97
+        }
     },
     "2wc": {
         "name": "2wc",
@@ -96,11 +116,6 @@
     },
     "Carl1_1": {
         "name": "Carl1_1",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "Cemsy": {
-        "name": "Cemsy",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -226,11 +241,6 @@
     },
     "FrozenNoah": {
         "name": "FrozenNoah",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "G0at3D": {
-        "name": "G0at3D",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -369,8 +379,8 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "JoelTK_": {
-        "name": "JoelTK_",
+    "Joel_the_king": {
+        "name": "Joel_the_king",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -479,6 +489,11 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "Lelouch610": {
+        "name": "Lelouch610",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "Lennart0911": {
         "name": "Lennart0911",
         "rank": "Error",
@@ -539,6 +554,11 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "Maekku": {
+        "name": "Maekku",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "Mansuni": {
         "name": "Mansuni",
         "rank": "Error",
@@ -561,6 +581,11 @@
     },
     "Mincheeen": {
         "name": "Mincheeen",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
+    "MoZadaTV": {
+        "name": "MoZadaTV",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -604,6 +629,11 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "NewNormal0947": {
+        "name": "NewNormal0947",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "NiklasMoWo": {
         "name": "NiklasMoWo",
         "rank": "Error",
@@ -634,11 +664,6 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "Otronix": {
-        "name": "Otronix",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
     "OutcroYoutube": {
         "name": "OutcroYoutube",
         "rank": "Error",
@@ -654,8 +679,8 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "Philosophin": {
-        "name": "Philosophin",
+    "Phoenix3000": {
+        "name": "Phoenix3000",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -699,13 +724,18 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "Reconest": {
-        "name": "Reconest",
+    "Red_An": {
+        "name": "Red_An",
         "rank": "Error",
         "minecraft_party": {}
     },
     "ReichesBrot": {
         "name": "ReichesBrot",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
+    "Ritokii": {
+        "name": "Ritokii",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -904,6 +934,11 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "WachsameWachtel": {
+        "name": "WachsameWachtel",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "Wienerisch": {
         "name": "Wienerisch",
         "rank": "Error",
@@ -1029,18 +1064,8 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "foenichs": {
-        "name": "foenichs",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
     "frutigall": {
         "name": "frutigall",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "galanzus": {
-        "name": "galanzus",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1069,8 +1094,8 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "lolisamakun": {
-        "name": "lolisamakun",
+    "lolisamasan": {
+        "name": "lolisamasan",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1104,6 +1129,11 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "otronix": {
+        "name": "otronix",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "qMika": {
         "name": "qMika",
         "rank": "Error",
@@ -1124,13 +1154,8 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "redrauber": {
-        "name": "redrauber",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "revolverz": {
-        "name": "revolverz",
+    "revolverz_": {
+        "name": "revolverz_",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1176,11 +1201,6 @@
     },
     "unausgesprochen": {
         "name": "unausgesprochen",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "vzqs": {
-        "name": "vzqs",
         "rank": "Error",
         "minecraft_party": {}
     },
