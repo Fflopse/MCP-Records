@@ -99,11 +99,6 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "Cemsy": {
-        "name": "Cemsy",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
     "Chander24": {
         "name": "Chander24",
         "rank": "Error",
@@ -176,43 +171,123 @@
     },
     "Ex4cted": {
         "name": "Ex4cted",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Premium+",
+        "minecraft_party": {
+            "Gewonnene Spiele": 3283.0,
+            "Gewonnene Minispiele": 19410.0,
+            "Gespielte Spiele": 4372.0,
+            "Gespielte Minispiele": 37863.0,
+            "Spielzeit": "60.0d 23.0h 21.0m",
+            "Punkte": 216656.0,
+            "Rang": 4,
+            "Winrate %": 75.09,
+            "Minigame Winrate %": 51.26
+        }
     },
     "Falke23_5": {
         "name": "Falke23_5",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Spieler",
+        "minecraft_party": {
+            "Gewonnene Spiele": 415.0,
+            "Gewonnene Minispiele": 2340.0,
+            "Gespielte Spiele": 1106.0,
+            "Gespielte Minispiele": 8329.0,
+            "Spielzeit": "12.0d 15.0h 13.0m",
+            "Punkte": 28089.0,
+            "Rang": 132,
+            "Winrate %": 37.52,
+            "Minigame Winrate %": 28.09
+        }
     },
     "Falke_01": {
         "name": "Falke_01",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Spieler",
+        "minecraft_party": {
+            "Gewonnene Spiele": 495,
+            "Gewonnene Minispiele": 2611.0,
+            "Gespielte Spiele": 1180.0,
+            "Gespielte Minispiele": 8834.0,
+            "Spielzeit": "13.0d 17.0h 58.0m",
+            "Punkte": 28168.0,
+            "Rang": 131,
+            "Winrate %": 41.95,
+            "Minigame Winrate %": 29.56
+        }
     },
     "Feinberg": {
         "name": "Feinberg",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "VIP",
+        "minecraft_party": {
+            "Gewonnene Spiele": 12,
+            "Gewonnene Minispiele": 77,
+            "Gespielte Spiele": 50,
+            "Gespielte Minispiele": 354,
+            "Spielzeit": "14h 10m",
+            "Punkte": 969,
+            "Rang": 22970,
+            "Winrate %": 24.0,
+            "Minigame Winrate %": 21.75
+        }
     },
     "Fflopse": {
         "name": "Fflopse",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Content",
+        "minecraft_party": {
+            "Gewonnene Spiele": 2847.0,
+            "Gewonnene Minispiele": 16226.0,
+            "Gespielte Spiele": 3843.0,
+            "Gespielte Minispiele": 29570.0,
+            "Spielzeit": "47.0d 9.0h 16.0m",
+            "Punkte": 170021.0,
+            "Rang": 8,
+            "Winrate %": 74.08,
+            "Minigame Winrate %": 54.87
+        }
     },
     "FluffyDragon2007": {
         "name": "FluffyDragon2007",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Spieler",
+        "minecraft_party": {
+            "Gewonnene Spiele": 73.0,
+            "Gewonnene Minispiele": 495.0,
+            "Gespielte Spiele": 340.0,
+            "Gespielte Minispiele": 2642.0,
+            "Spielzeit": "4.0d 11.0h 31.0m",
+            "Punkte": 7046.0,
+            "Rang": 1276,
+            "Winrate %": 21.47,
+            "Minigame Winrate %": 18.74
+        }
     },
     "FlyingAutismus": {
         "name": "FlyingAutismus",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Premium",
+        "minecraft_party": {
+            "Gewonnene Spiele": 389,
+            "Gewonnene Minispiele": 2413,
+            "Gespielte Spiele": 1708.0,
+            "Gespielte Minispiele": 14115.0,
+            "Spielzeit": "21.0d 11.0h 35.0m",
+            "Punkte": 28383.0,
+            "Rang": 128,
+            "Winrate %": 22.78,
+            "Minigame Winrate %": 17.1
+        }
     },
     "FlyingKyubi": {
         "name": "FlyingKyubi",
-        "rank": "Error",
-        "minecraft_party": {}
+        "rank": "Premium",
+        "minecraft_party": {
+            "Gewonnene Spiele": 1160,
+            "Gewonnene Minispiele": 6248,
+            "Gespielte Spiele": 2171,
+            "Gespielte Minispiele": 18330,
+            "Spielzeit": "27d 19h 42m",
+            "Punkte": 64177,
+            "Rang": 46,
+            "Winrate %": 53.43,
+            "Minigame Winrate %": 34.09
+        }
     },
     "ForceFox": {
         "name": "ForceFox",
@@ -489,8 +564,8 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "Lubo0": {
-        "name": "Lubo0",
+    "Lubottus": {
+        "name": "Lubottus",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -554,6 +629,11 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "MoZadaTV": {
+        "name": "MoZadaTV",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "Morittz": {
         "name": "Morittz",
         "rank": "Error",
@@ -594,11 +674,6 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "NewNormal0947": {
-        "name": "NewNormal0947",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
     "NiklasMoWo": {
         "name": "NiklasMoWo",
         "rank": "Error",
@@ -629,11 +704,6 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "Otronix": {
-        "name": "Otronix",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
     "OutcroYoutube": {
         "name": "OutcroYoutube",
         "rank": "Error",
@@ -646,6 +716,11 @@
     },
     "Persidieus": {
         "name": "Persidieus",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
+    "Philosophin": {
+        "name": "Philosophin",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -691,11 +766,6 @@
     },
     "Reconest": {
         "name": "Reconest",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "Red_An": {
-        "name": "Red_An",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -781,11 +851,6 @@
     },
     "Simlll": {
         "name": "Simlll",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "Sinochaloll": {
-        "name": "Sinochaloll",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -901,6 +966,11 @@
     },
     "Vanillinchen": {
         "name": "Vanillinchen",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
+    "WachsameWachtel": {
+        "name": "WachsameWachtel",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1044,6 +1114,11 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "jiimmii": {
+        "name": "jiimmii",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "juvona": {
         "name": "juvona",
         "rank": "Error",
@@ -1061,11 +1136,6 @@
     },
     "lizsyy": {
         "name": "lizsyy",
-        "rank": "Error",
-        "minecraft_party": {}
-    },
-    "lolisamakun": {
-        "name": "lolisamakun",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1099,6 +1169,11 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "otronix": {
+        "name": "otronix",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "pascalsiiakam": {
         "name": "pascalsiiakam",
         "rank": "Error",
@@ -1129,8 +1204,8 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "revolverz": {
-        "name": "revolverz",
+    "revolverz_": {
+        "name": "revolverz_",
         "rank": "Error",
         "minecraft_party": {}
     },
@@ -1179,6 +1254,11 @@
         "rank": "Error",
         "minecraft_party": {}
     },
+    "vzqs": {
+        "name": "vzqs",
+        "rank": "Error",
+        "minecraft_party": {}
+    },
     "xBaumeisterin": {
         "name": "xBaumeisterin",
         "rank": "Error",
@@ -1214,8 +1294,8 @@
         "rank": "Error",
         "minecraft_party": {}
     },
-    "xjimmi": {
-        "name": "xjimmi",
+    "xyof": {
+        "name": "xyof",
         "rank": "Error",
         "minecraft_party": {}
     },
